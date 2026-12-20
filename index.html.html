@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Papa's Webstudio creates modern, mobile-friendly websites for businesses of every kind.">
+<title>Papa's Webstudio | Websites for Every Business</title>
+<style>
+:root{--bg:#0b1018;--panel:#121b27;--panel2:#172333;--text:#f4f7fb;--muted:#a8b4c3;--accent:#62d6c5;--accent2:#9b8cff;--line:#263445;--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#18313a 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b1018eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:850;font-size:1.12rem;letter-spacing:-.04em}.brand span{color:var(--accent)}nav{display:flex;gap:25px;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:999px;background:var(--accent);color:#071512;font-weight:800;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.secondary{background:transparent;color:var(--text);border:1px solid #405164}
+.hero{padding:100px 0 78px}.eyebrow{color:var(--accent);font-size:.78rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase}.hero h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.065em;max-width:850px;margin:18px 0}.hero h1 em{font-style:normal;color:var(--accent)}.lead{max-width:650px;color:var(--muted);font-size:1.12rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.trust{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:.88rem;margin-top:42px}.trust span:before{content:"✦";color:var(--accent);margin-right:8px}
+section{padding:72px 0}.section-head{max-width:650px;margin-bottom:32px}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.045em;margin:10px 0}.section-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:24px;min-height:190px}.icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:#62d6c51c;color:var(--accent);font-size:1.3rem;margin-bottom:18px}.card h3{margin:0 0 7px}.card p{margin:0;color:var(--muted);font-size:.94rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}.feature{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px}.feature h3{font-size:1.35rem;margin:0 0 10px}.feature p{color:var(--muted)}.check{display:flex;gap:10px;margin:12px 0;color:#dbe4ed}.check b{color:var(--accent)}
+.process{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step-num{color:var(--accent);font-weight:900;font-size:.85rem;letter-spacing:.12em}
+.contact{background:linear-gradient(135deg,#142c34,#151c2c);border:1px solid #2a4b52;border-radius:28px;padding:clamp(22px,5vw,48px);display:grid;grid-template-columns:.85fr 1.15fr;gap:35px}.contact h2{font-size:clamp(2rem,4vw,3rem);line-height:1.08;letter-spacing:-.045em;margin:10px 0}.contact p{color:var(--muted)}.email{color:var(--accent);font-weight:750}
+form{display:grid;grid-template-columns:1fr 1fr;gap:13px}label{display:block;font-size:.85rem;color:#d7e0e9;font-weight:650;margin-bottom:6px}.field{min-width:0}.field.full{grid-column:1/-1}input,select,textarea{width:100%;border:1px solid #344658;background:#0d1621;color:var(--text);border-radius:11px;padding:13px 14px;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px #62d6c51c}textarea{min-height:125px;resize:vertical}select{color-scheme:dark}.form-note{grid-column:1/-1;color:var(--muted);font-size:.8rem;margin:0}.submit{grid-column:1/-1;justify-self:start}.hp{position:absolute;left:-5000px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.86rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.split,.contact{grid-template-columns:1fr}.process{grid-template-columns:1fr}.hero{padding-top:75px}}
+@media(max-width:540px){.grid{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1120px)}.hero{padding:65px 0 48px}section{padding:52px 0}form{grid-template-columns:1fr}.field.full,.form-note,.submit{grid-column:1}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">PAPA'S <span>WEBSTUDIO</span></a>
+<nav aria-label="Main navigation"><a href="#services">Services</a><a href="#businesses">Who we help</a><a href="#process">How it works</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Start a project</a>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Websites built around your business</div>
+<h1>Your business deserves a <em>better</em> online presence.</h1>
+<p class="lead">Papa's Webstudio creates clean, modern websites for businesses of every kind. Whether you run a local shop, offer a service, or serve up great food, let's build a website that makes it easy for customers to find you and get in touch.</p>
+<div class="actions"><a class="btn" href="#contact">Tell us about your website ↗</a><a class="btn secondary" href="#services">Explore services</a></div>
+<div class="trust"><span>Made for all business types</span><span>Mobile-friendly layouts</span><span>Designed around your goals</span></div>
+</div></section>
+<section id="businesses"><div class="wrap">
+<div class="section-head"><div class="eyebrow">One studio. Every industry.</div><h2>Whatever you do, your website should work for you.</h2><p>We don't use a one-size-fits-all approach. The layout and features are planned around what your business actually needs.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">✂</div><h3>Barbers & salons</h3><p>Show services, prices, photos, opening hours, and booking or enquiry options.</p></article>
+<article class="card"><div class="icon">☕</div><h3>Cafés & restaurants</h3><p>Present menus, food photos, location details, hours, and ways to contact you.</p></article>
+<article class="card"><div class="icon">⌂</div><h3>Home services</h3><p>For plumbers, electricians, cleaners, landscapers, and local contractors.</p></article>
+<article class="card"><div class="icon">▣</div><h3>Retail & clothing</h3><p>Highlight products, collections, store information, and customer enquiries.</p></article>
+<article class="card"><div class="icon">◇</div><h3>Automotive</h3><p>For detailers, mechanics, dealerships, and other automotive businesses.</p></article>
+<article class="card"><div class="icon">＋</div><h3>Other businesses</h3><p>Have a different kind of business? We'll shape the site around your idea.</p></article>
+</div>
+</div></section>
+<section id="services"><div class="wrap">
+<div class="section-head"><div class="eyebrow">What we can build</div><h2>The right features for your customers.</h2><p>Start with what matters most. Your project request can include the features you have in mind.</p></div>
+<div class="split">
+<div class="feature"><h3>Website design</h3><p>A clear, professional online home for your business, with a consistent look and easy navigation.</p><div class="check"><b>✓</b> Custom page layouts and branding</div><div class="check"><b>✓</b> Mobile and desktop-friendly design</div><div class="check"><b>✓</b> Services, menus, galleries, and FAQs</div></div>
+<div class="feature"><h3>Useful business features</h3><p>Give visitors a simple way to learn about your business and take the next step.</p><div class="check"><b>✓</b> Contact and quote request forms</div><div class="check"><b>✓</b> Booking or appointment enquiries</div><div class="check"><b>✓</b> Location, hours, and social links</div></div>
+</div>
+</div></section>
+<section id="process"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Simple process</div><h2>From idea to website.</h2></div>
+<div class="process">
+<div class="card"><div class="step-num">STEP 01</div><h3>Tell us what you need</h3><p>Share your business type, goals, style, and the features you want.</p></div>
+<div class="card"><div class="step-num">STEP 02</div><h3>Plan and design</h3><p>We shape the pages and design around your business and your customers.</p></div>
+<div class="card"><div class="step-num">STEP 03</div><h3>Review and prepare</h3><p>Review the result, request adjustments, and plan the next steps for launch.</p></div>
+</div>
+</div></section>
+<section id="contact"><div class="wrap">
+<div class="contact">
+<div><div class="eyebrow">Let's get started</div><h2>Tell us about the website you have in mind.</h2><p>Fill out the project request. You can be as detailed as you like—your business doesn't need to fit into a category.</p><p>Prefer email? <a class="email" href="mailto:papawebstudio@gmail.com">papawebstudio@gmail.com</a></p></div>
+<form action="https://formspree.io/f/xkjbvkaq" method="POST">
+<div class="field"><label for="name">Your name *</label><input id="name" name="name" autocomplete="name" required placeholder="Your name"></div>
+<div class="field"><label for="email">Your email *</label><input id="email" type="email" name="email" autocomplete="email" required placeholder="you@example.com"></div>
+<div class="field"><label for="business">Business name</label><input id="business" name="business" placeholder="Your business"></div>
+<div class="field"><label for="industry">Business type</label><input id="industry" name="industry" placeholder="e.g. café, plumbing, retail"></div>
+<div class="field full"><label for="goal">What should the website help you do?</label><select id="goal" name="website_goal"><option value="">Choose a main goal</option><option>Get more enquiries or leads</option><option>Show services and prices</option><option>Display products or a menu</option><option>Help customers book appointments</option><option>Build awareness and look professional</option><option>Something else</option></select></div>
+<div class="field full"><label for="features">What pages or features would you like?</label><textarea id="features" name="features" placeholder="For example: home page, about page, service list, gallery, booking form, menu, contact page..."></textarea></div>
+<div class="field full"><label for="style">Any design ideas or preferred colors?</label><input id="style" name="design_preferences" placeholder="Describe the style you want"></div>
+<div class="field full"><label for="notes">Anything else we should know?</label><textarea id="notes" name="additional_notes" placeholder="Share any other details, links, or questions."></textarea></div>
+<div class="hp" aria-hidden="true"><label for="_gotcha">Leave this field empty</label><input id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="_subject" value="New website project request — Papa's Webstudio">
+<p class="form-note">Submitting this form sends your project request to Papa's Webstudio. Please don't include passwords or sensitive personal information.</p>
+<button class="btn submit" type="submit">Send website request ↗</button>
+</form>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div>© 2026 Papa's Webstudio. All rights reserved.</div><div>Websites for businesses of every kind · <a class="email" href="mailto:papawebstudio@gmail.com">papawebstudio@gmail.com</a></div></div></footer>
+</body>
+</html>
